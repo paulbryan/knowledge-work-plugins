@@ -341,7 +341,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/fastly/fastly-agent-toolkit.git",
-        "sha": "6db70eaf54ba885d56091861224987d6cf06c429"
+        "sha": "c5331d1af030f32fbb45e120419c8bb9c93fde9e"
       },
       "homepage": "https://github.com/fastly/fastly-agent-toolkit/blob/main/README.md"
     },
