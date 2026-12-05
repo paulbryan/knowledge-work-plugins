@@ -586,7 +586,7 @@
         "url": "https://github.com/qodo-ai/qodo-skills.git",
         "path": "packages/qodo",
         "ref": "main",
-        "sha": "80240e3f5b40d4b8e39935926770f7be0ddb5cde"
+        "sha": "6be86b6a6bbc451d0194b80c99bdceb98e04d39a"
       },
       "homepage": "https://qodo.ai"
     },
