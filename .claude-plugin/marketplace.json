@@ -259,7 +259,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/Zoominfo/zoominfo-mcp-plugin.git",
-        "sha": "31a1ec506078e0aaf4e14e098e39865f32777d8a"
+        "sha": "a65c315a00459c14756289621cd278c8ac1a082c"
       },
       "homepage": "https://zoominfo.com"
     },
