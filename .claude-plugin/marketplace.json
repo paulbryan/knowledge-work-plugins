@@ -271,7 +271,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mintlify/mintlify-claude-plugin.git",
-        "sha": "acd6d2e0128c4f235d55cfb8d8c91ecbdd5df8cc"
+        "sha": "c6808a8a05e6b3328d2b3aaddfbd9f9396d906ef"
       },
       "homepage": "https://www.mintlify.com/"
     },
